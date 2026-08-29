@@ -1,0 +1,47 @@
+{
+  "pid": 18324,
+  "ppid": 7721,
+  "name": "demo-updater.exe",
+  "exe": "C:\\Users\\demo\\AppData\\Roaming\\demo-updater.exe",
+  "username": "DEMO-PC\\demo",
+  "cmdline": [
+    "C:\\Users\\demo\\AppData\\Roaming\\demo-updater.exe",
+    "--token",
+    "DEMO_SECRET_MUST_BE_REDACTED"
+  ],
+  "create_time": "2026-08-28T21:41:18+08:00",
+  "status": "running",
+  "parent_name": "powershell.exe",
+  "ancestry": [
+    {"pid": 7721, "name": "powershell.exe"},
+    {"pid": 1024, "name": "explorer.exe"}
+  ],
+  "signature_status": "NotSigned",
+  "signer": "",
+  "sha256": "B7A782741F667201B54880C925FAEC4B19393F9003F6E64D8A118F48A912B365",
+  "file_created": "2026-08-28T21:40:00+08:00",
+  "file_modified": "2026-08-28T21:40:00+08:00",
+  "recently_created": true,
+  "persistence": [
+    {
+      "kind": "registry_run",
+      "name": "DemoUpdater",
+      "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+      "command": "C:\\Users\\demo\\AppData\\Roaming\\demo-updater.exe"
+    }
+  ],
+  "connections": [
+    {
+      "pid": 18324,
+      "process_name": "demo-updater.exe",
+      "protocol": "TCP",
+      "local_address": "192.0.2.25",
+      "local_port": 51823,
+      "remote_address": "203.0.113.10",
+      "remote_port": 443,
+      "status": "ESTABLISHED",
+      "external": true
+    }
+  ]
+}
+

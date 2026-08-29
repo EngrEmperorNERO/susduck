@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "susduck"
+version = "0.1.0"
+description = "Windows-first, read-only endpoint inspection CLI and terminal UI"
+requires-python = ">=3.12"
+dependencies = [
+  "psutil>=6.0,<8.0",
+  "rich>=13.0,<15.0",
+  "textual>=8.2,<9.0",
+]
+
+[project.optional-dependencies]
+claude = ["anthropic>=1.0,<2.0"]
+dev = ["pytest>=8.0,<10.0"]
+
+[project.scripts]
+susduck = "app.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
+
+[tool.setuptools.package-data]
+"app.inspect.fixtures" = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

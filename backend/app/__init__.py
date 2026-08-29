@@ -1,0 +1,2 @@
+"""SusDuck backend package."""
+
